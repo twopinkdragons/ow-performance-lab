@@ -818,5 +818,18 @@
     "vodReviewed": false,
     "leaverThrower": false,
     "date": "2026-11-23"
+  },
+  {
+    "map": "Grímsvötn",
+    "hero": "Tracer",
+    "result": "Loss",
+    "rank": "Gold",
+    "division": 1,
+    "percent": 36,
+    "goodComment": "",
+    "badComment": "Wrap around to the grassy side of Grims more often to cause more chaos in the backline",
+    "vodReviewed": true,
+    "leaverThrower": false,
+    "date": "2026-11-29"
   }
 ]
