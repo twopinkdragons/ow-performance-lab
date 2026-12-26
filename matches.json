@@ -844,5 +844,18 @@
     "vodReviewed": false,
     "leaverThrower": false,
     "date": "2026-11-29"
+  },
+  {
+    "map": "King's Row",
+    "hero": "Tracer",
+    "result": "Win",
+    "rank": "Gold",
+    "division": 1,
+    "percent": 38,
+    "goodComment": "Stomp",
+    "badComment": "",
+    "vodReviewed": false,
+    "leaverThrower": false,
+    "date": "2026-12-26"
   }
 ]
